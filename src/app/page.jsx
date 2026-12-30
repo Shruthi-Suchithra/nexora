@@ -54,7 +54,7 @@ async function derivePasswordHash(password, salt) {
   const saltBytes = salt ?? window.crypto.getRandomValues(new Uint8Array(16));
   const hash = await window.crypto.subtle.deriveBits(
     {
-      name: "PBKDF2",
+      name: "PBKDF2   hello",
       salt: saltBytes,
       iterations: 120000,
       hash: "SHA-256",
