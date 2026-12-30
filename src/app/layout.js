@@ -2,7 +2,7 @@ import "./globals.css";
 
 export const metadata = {
   title: "Nexora",
-  description: "Nexora Business Dashboard",
+  description: "Nexora Business",
 };
 
 export default function RootLayout({
