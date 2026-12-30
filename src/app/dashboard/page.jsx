@@ -10,7 +10,7 @@ const stats = [
 ];
  
 const categories = [
-  { name: "Smartphones", value: 29, color: "#8b5cf6" },
+  { name: "Iphone", value: 29, color: "#8b5cf6" },
   { name: "Laptops", value: 25, color: "#38bdf8" },
   { name: "Furniture", value: 18, color: "#fbbf24" },
   { name: "Beauty", value: 15, color: "#10b981" },
